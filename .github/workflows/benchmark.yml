@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [master, main]
 permissions:
-  pull-requests: write
+  contents: read
 
 concurrency:
   # group by workflow and ref; the last slightly strange component ensures that for pull
@@ -20,3 +20,10 @@ jobs:
         with:
           julia-version: '1'
           tune: 'false'
+          # Otherwise AirspeedVelocity comments directly on same-repository PRs.
+          job-summary: 'true'
+      - uses: actions/upload-artifact@v7
+        with:
+          name: airspeedvelocity-results-julia-1
+          path: body.md
+          if-no-files-found: error
