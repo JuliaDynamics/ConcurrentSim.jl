@@ -1,0 +1,10 @@
+JuliaDynamics/ConcurrentSim.jl — The benchmark suite exists, but pull_request_target runs fail before starting a job. Inspect the startup error and existing PR #173. Keep the fix consistent with JuliaDynamics/ResumableFunctions.jl PR #177. Prefer running benchmarks on pull_request with read-only permissions and keeping any necessary comment step separate. Verify a real timing on a PR and avoid duplicating the existing migration.
+
+Recheck CI first. Follow AGENTS.md and use your own worktree. Store the transcript in Entire using approved hooks. Keep secrets out.
+
+https://github.com/JuliaDynamics/ConcurrentSim.jl/actions/runs/52756970972
+https://github.com/JuliaDynamics/ConcurrentSim.jl/pull/173
+
+This is one of several parallel CI tasks. Use a unique worktree and keep Julia test and precompile concurrency low. Check for an existing fix or PR before making changes. Work only in ConcurrentSim. Another chat handles the corresponding ResumableFunctions change.
+
+Resume your original CI 17 task in this same thread. The user authorized CLI Full Access to continue it after the paused desktop turn. Preserve the original scope, instructions and any later user guidance. Check existing results, worktrees, commits and PRs before acting so nothing runs twice. If already complete, report the result and stop. Follow the workspace AGENTS.md, use only your own worktree for changes, use the approved Entire hooks and keep secrets out of transcripts. Many threads share the machine. Limit local parallelism. For memory-intensive Julia tests or precompilation use flock /tmp/qsavory-ci-resume.VVU13B/julia-1.lock before the command to share the three execution slots. Give a concise final result and any relevant PR link.
